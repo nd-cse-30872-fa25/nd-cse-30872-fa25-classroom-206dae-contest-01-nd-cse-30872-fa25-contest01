@@ -1,7 +1,8 @@
 # CSE 30872 Programming Challenges (Fall 2023) - Contest 1
 
-- **Group Name**: 
+- **Group Name**: allie-catherine-charlie
 
 - **Group Members**: 
-    - Domer McDomerson (dmcdomers@nd.edu) 
-    - Belle Fleur (bfleur@nd.edu) 
+    - Catherine Healy (chealy5@nd.edu)
+    - Allie Sproul (asproul@nd.edu)
+    - Charlie Devine (cdevine5@nd.edu)
