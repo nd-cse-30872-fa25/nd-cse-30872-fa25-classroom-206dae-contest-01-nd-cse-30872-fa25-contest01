@@ -3,5 +3,6 @@
 - **Group Name**: 
 
 - **Group Members**: 
-    - Domer McDomerson (dmcdomers@nd.edu) 
-    - Belle Fleur (bfleur@nd.edu) 
+    - Jose Gonzalez (jgonza43@nd.edu) 
+    - Jeffery Perez (jperez27@nd.edu)
+    - Daylon King (dking24@nd.edu)
