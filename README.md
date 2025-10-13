@@ -1,7 +1,7 @@
 # CSE 30872 Programming Challenges (Fall 2023) - Contest 1
 
-- **Group Name**: 
+- **Group Name**: Jack and Elissa
 
 - **Group Members**: 
-    - Domer McDomerson (dmcdomers@nd.edu) 
-    - Belle Fleur (bfleur@nd.edu) 
+    - Jack Decker (jdecker3@nd.edu)
+    - Elissa McDermott (emcderm3@nd.edu)
