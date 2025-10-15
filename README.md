@@ -3,5 +3,5 @@
 - **Group Name**: 
 
 - **Group Members**: 
-    - Domer McDomerson (dmcdomers@nd.edu) 
-    - Belle Fleur (bfleur@nd.edu) 
+    - Vince Andriacco (vandriac@nd.edu) 
+    - Charlie Gussen (cgussen@nd.edu) 
